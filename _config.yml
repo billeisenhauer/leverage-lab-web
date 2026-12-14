@@ -35,6 +35,7 @@ exclude:
   - vendor
   - README.md
   - DX_PROTOCOL.md
+  - Gemfile
   - Gemfile.lock
   - .env
   - .env.example
